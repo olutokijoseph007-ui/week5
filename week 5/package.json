@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-study-practice",
+  "version": "1.0.0",
+  "description": "Study practice for understanding Node.js and npm/yarn basics",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "author": "Jo Boy",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
